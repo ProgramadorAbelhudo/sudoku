@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku</title>
+    <link rel="icon" type="image/x-icon" href="logo.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sudoku</h1>
+        
+        <div class="controls">
+            <button onclick="iniciarJogo('muitofacil')">Muito Fácil</button>
+            <button onclick="iniciarJogo('facil')">Fácil</button>
+            <button onclick="iniciarJogo('medio')">Médio</button>
+            <button onclick="iniciarJogo('dificil')">Difícil</button>
+            <button onclick="iniciarJogo('muitodificil')">Muito Difícil</button>
+        </div>
+
+        <div id="tabuleiro-sudoku" class="tabuleiro"></div>
+
+        <div class="actions">
+            <button onclick="verificarSolucao()" id="btn-verificar" disabled>Verificar Solução</button>
+        </div>
+
+        <p id="mensagem"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
